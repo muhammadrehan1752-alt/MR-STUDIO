@@ -1,0 +1,6 @@
+{
+  "name": "Corda Atelier",
+  "description": "Architectural objects, precision timepieces, and interactive custom-configured industrial design goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
